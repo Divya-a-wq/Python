@@ -1,0 +1,5 @@
+print("hello world")
+print("my name is divya nishad","my age is 21 year")
+print("my name is divya")
+print("my age is 21 year")
+print(21+230)

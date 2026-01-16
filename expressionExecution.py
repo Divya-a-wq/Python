@@ -1,0 +1,15 @@
+a,b=2,3
+Txt="@"
+print(2*Txt*3)
+A,B="2",3
+print((A+Txt)*B)
+c=4
+print(a+b*c)
+d=5.0
+print(a*d)
+print(b/a)
+print(b//a)
+e=-14
+print(e%a)
+print(b%a)
+print(a%e)

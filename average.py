@@ -1,0 +1,6 @@
+num1=float(input("first number is:"))
+num2=float(input("second number is:"))
+num3=float(input("third number is:"))
+num4=float(input("fourth number is:"))
+num5=float(input("fifth number is:"))
+print("average is:",((num1+num2+num3+num4+num5)/5))

@@ -1,0 +1,8 @@
+num=(int(input("first number is:")))
+num1=(int(input("second  number is:")))
+print(num+num1)
+name=input("Name:")
+print(name)
+num2=float(input("your first number is:"))
+num3=float(input("your first number is:"))
+print(num2+num3)

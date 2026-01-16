@@ -1,0 +1,16 @@
+Lists=[2,1,3]
+Lists.append(4)
+print(Lists)
+Lists.sort()
+print(Lists)
+Lists.sort(reverse=True)
+print(Lists)
+Lists.reverse()
+print(Lists)
+Lists.insert(2,5)
+print(Lists)
+list=["apple","cherry","banana"]
+list.sort()
+print(list)
+Lists.pop(3)
+print(Lists)
